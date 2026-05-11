@@ -1,0 +1,10 @@
+{
+    "Analysis": "GPA Analysis",
+    "Total students": 10000,
+    "Average GPA": 3.62,
+    "Highest GPA": 4.0,
+    "Lowest GPA": 1.92,
+    "High performers (GPA >= 3.5)": 6557,
+    "Very high GPA (>=3.8)": 4301,
+    "Hard working students (study_hours_per_day > 4)": 3560
+}
